@@ -1,0 +1,24 @@
+body {
+    font-family: sans-serif;
+    max-width: 500px;
+    margin: 20px auto;
+  }
+  
+  #messages {
+    border: 1px solid #ccc;
+    height: 300px;
+    padding: 10px;
+    overflow-y: auto;
+    margin-bottom: 10px;
+  }
+  
+  #form {
+    display: flex;
+    gap: 5px;
+  }
+  
+  #input {
+    flex: 1;
+    padding: 5px;
+  }
+  
